@@ -71,6 +71,5 @@
 
 <div align="center">
   <p><strong>“Código bem feito transforma ideias em realidade.”</strong></p>
-  <img src="https://img.shields.io/badge/BLACK%20%26%20MINT-0B0F0E?style=for-the-badge&labelColor=0B0F0E&color=9FFFD1" alt="Black and Mint" />
   <p><sub>© MkzinnDev • Desenvolvido com dedicação.</sub></p>
 </div>
